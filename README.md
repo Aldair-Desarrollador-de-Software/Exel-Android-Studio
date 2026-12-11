@@ -8,12 +8,10 @@ Aplicación Android desarrollada en **Android Studio** para trabajar con hojas d
 
 ## 📱 Capturas de pantalla
 
-<!-- Sube tus capturas a una carpeta "screenshots/" del repositorio y enlázalas así: -->
-<!-- <img src="screenshots/captura1.png" width="250"> <img src="screenshots/captura2.png" width="250"> -->
-
-| Pantalla principal | Hoja de cálculo |
-|:---:|:---:|
-| *(agrega captura)* | *(agrega captura)* |
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1f354450-2ec0-44c0-9aed-74744fbfac40" width="300" alt="Captura 1">
+  <img src="https://github.com/user-attachments/assets/8eb088bc-377e-4a37-b26e-5cddd761b119" width="300" alt="Captura 2">
+</p>
 
 ---
 
